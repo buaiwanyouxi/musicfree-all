@@ -2,7 +2,7 @@
   "plugins": [
     {
       "name": "我要下歌",
-      "version": "0.0.14",
+      "version": "0.2.0",
       "url": "https://gitee.com/koujiao/musicfree-tianpeng/raw/master/musicfree-xiage/xiage.js",
       "id": 1
     },
