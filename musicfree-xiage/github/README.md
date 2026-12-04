@@ -12,6 +12,9 @@ https://raw.githubusercontent.com/buaiwanyouxi/musicfree-all/main/musicfree-xiag
 下载 `xiage.js` 文件，在 MusicFree 中手动导入。
 
 ## 更新日志
+### 0.2.0 (2026-12-04)
+- 修复 PC 端中文乱码：源文件 GBK 编码与线上 mojibake 二次错误转码，三份布局全量转 UTF-8。
+
 ### 0.0.14 (2026-09-23)
 - 发布版，包含完整插件逻辑（单文件、无外部依赖）
 - 支持搜索、播放、歌单等功能
